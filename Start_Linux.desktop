@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Camera Line Follower
+Comment=Check ROS dependencies and start Gazebo with the live camera
+Exec=python3 -c "import os,pathlib,sys,urllib.parse; p=sys.argv[1]; p=urllib.parse.unquote(urllib.parse.urlsplit(p).path) if p.startswith('file:') else p; os.execv('/bin/bash',['bash',str(pathlib.Path(p).with_name('Start_Linux.sh'))])" %k
+Icon=applications-education
+Terminal=true
+Categories=Education;Science;
